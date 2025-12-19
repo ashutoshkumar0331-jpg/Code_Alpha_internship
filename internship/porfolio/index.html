@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- ===== INTERNAL CSS ===== -->
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#222;
+    z-index:1000;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:24px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav-links li a:hover{
+    color:#ff6600;
+}
+
+/* HOME */
+.home{
+    height:100vh;
+    background:linear-gradient(to right,#111,#444);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding-top:60px;
+}
+
+.home h2{
+    font-size:42px;
+}
+
+.home span{
+    color:#ff6600;
+}
+
+.home p{
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 25px;
+    background:#ff6600;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#cc5200;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+/* ABOUT */
+.about-container{
+    max-width:1000px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:250px;
+    border-radius:10px;
+}
+
+/* SKILLS */
+.skills-box{
+    max-width:900px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+}
+
+/* PROJECTS */
+.project-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact-form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border-radius:5px;
+    border:none;
+    outline:none;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav>
+    <h2 class="logo">Portfolio</h2>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <div>
+        <h2>Hello, I'm <span>Ashutosh Kumar</span></h2>
+        <p>Frontend Web Developer</p>
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+        <img src="https://via.placeholder.com/250" alt="Profile">
+        <p>
+            I am a passionate web developer skilled in HTML, CSS and JavaScript.
+            I love building responsive and interactive websites.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-box">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Bootstrap</div>
+        <div class="skill">React</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+        <div class="project">Image Gallery</div>
+        <div class="project">Portfolio Website</div>
+        <div class="project">Landing Page</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Message"></textarea>
+        <button class="btn">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Your Name | Portfolio</p>
+</footer>
+
+<!-- ===== INTERNAL JAVASCRIPT ===== -->
+<script>
+// Smooth scroll (extra safety)
+document.querySelectorAll("a[href^='#']").forEach(anchor => {
+    anchor.addEventListener("click", function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href"))
+        .scrollIntoView({ behavior: "smooth" });
+    });
+});
+</script>
+
+</body>
+</html>
